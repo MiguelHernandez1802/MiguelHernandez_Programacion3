@@ -1,0 +1,400 @@
+fileFormatVersion: 2
+guid: 107e23462ea7fdb4daaeeb481f9e8594
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build1_MAT
+    second: {fileID: 2100000, guid: 735ca272e107e9e45a2b54511a8239ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build2_MAT
+    second: {fileID: 2100000, guid: c5eda027b1802dc4e9a3c28ce0e2fd2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build3_MAT
+    second: {fileID: 2100000, guid: 7896f60094cd2a64cb3097fdb7157049, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build4_MAT
+    second: {fileID: 2100000, guid: 7eea2ed15a96e4948ab7f6ac5602eea6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build5_MAT
+    second: {fileID: 2100000, guid: fdbbf93cd0d0fc747be502d08b53540d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build6_MAT
+    second: {fileID: 2100000, guid: adef0134814ce874c838231a53d9caa5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build7_MAT
+    second: {fileID: 2100000, guid: 6164f8aa99467ba45bcc78a120f12ee3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build8_MAT
+    second: {fileID: 2100000, guid: 8c84ff6e08bed51439a7151ac30d91d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Build9_MAT
+    second: {fileID: 2100000, guid: 04e9579ac0b43da458af79d0d1357e9b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_mat
+    second: {fileID: 2100000, guid: e21fdd533d6b5e647bbc48465c042c01, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CameraGlass_m
+    second: {fileID: 2100000, guid: 6dcd4fc047f34b949ac5763862a05023, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DumpsterLid_mat
+    second: {fileID: 2100000, guid: e8eb8e99cc3b90d43a177bc2fb79bb0c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Dumpster_mat
+    second: {fileID: 2100000, guid: 69c8cf09bff7bce47856d155a1e9ad57, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Frame_mat
+    second: {fileID: 2100000, guid: 347e54f77595e7d429b9ba367f26328b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GLASS_Clear_m
+    second: {fileID: 2100000, guid: 895be7c8a08c1b948bf0b373e299cb5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GLASS_Dirty-E_m
+    second: {fileID: 2100000, guid: 69e6ca05899b8234ba93e0ed074cac48, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GLASS_Dirty_m
+    second: {fileID: 2100000, guid: 36916f8942afa55488ce160871737122, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lamp1_mat
+    second: {fileID: 2100000, guid: 849d11cad4d7fda448f5b9d538beb26b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lamp2_mat
+    second: {fileID: 2100000, guid: 77700a539e429e94d95299f5931efee1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Landscape_MAT
+    second: {fileID: 2100000, guid: 279dc81b2aba11b448f1225e6c5bad64, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoofProp_mat
+    second: {fileID: 2100000, guid: 15e08ef197abc604cb33a3a8f48784fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RustyTrim_mat
+    second: {fileID: 2100000, guid: f89b4c5a9175c684ea148eb8b4b37cf0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SteelWorn_mat
+    second: {fileID: 2100000, guid: 064ace2ee46eea543936b8b15b6554fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Trashcan_mat
+    second: {fileID: 2100000, guid: 8ed16686348e4e442a26e520d32032b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Walls2_mat
+    second: {fileID: 2100000, guid: a5bf0ca280929cc4a878f9e6c5b1a195, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: barbedwire_mat
+    second: {fileID: 2100000, guid: 2c3b8c2abcd3f26448d6d8af547784af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: basket_mat
+    second: {fileID: 2100000, guid: e915892b28645544893df6bfb7423357, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: basketnet_mat
+    second: {fileID: 2100000, guid: d9faeb6c6e7542b4697976966e11ece4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bench_mat
+    second: {fileID: 2100000, guid: 4a4551e63399ecb40830b244f61a808a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bolts_mat
+    second: {fileID: 2100000, guid: ee1d84326d3aa91498033367b322683e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cam_m
+    second: {fileID: 2100000, guid: 3a1bfd66e900cc24fb1be024abe0d4bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dishframe_mat
+    second: {fileID: 2100000, guid: 81b0d1e8158da5b4ab9c09303f1e4340, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: door_mat
+    second: {fileID: 2100000, guid: ff282d8b4a2eb904388c8773f51f2001, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: door_single_mat
+    second: {fileID: 2100000, guid: a5e6b29b159b5a74294ea1d9a70e06af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: doors_mat
+    second: {fileID: 2100000, guid: c0d35a590abc23d44863f871cfc6b394, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: facets_mat
+    second: {fileID: 2100000, guid: a6cba551f176b4141a6f5db3dd9c1563, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fence_mat
+    second: {fileID: 2100000, guid: 6577d393bda69064dbb7507397cc94a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gates_mat
+    second: {fileID: 2100000, guid: 6dd84480bc88b7d44b883dc3b4404ae9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grills_mat
+    second: {fileID: 2100000, guid: b9c5a6f26231da0489022e7a941886e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: intercom_Mat
+    second: {fileID: 2100000, guid: a90e20390d4cee4448b5f2e086918361, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lamps_emitter_mat
+    second: {fileID: 2100000, guid: 8039e66a3920a1342bf794333876f336, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lamps_mat
+    second: {fileID: 2100000, guid: 1c556f7d1cc87b744b6ee457689fe0f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lamps_reflector_mat
+    second: {fileID: 2100000, guid: 1f0e421b6eeb3b84aa7a6a3e24cffb9c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lighttop_mat
+    second: {fileID: 2100000, guid: 3b9e96575c9d7f443834ba4dffa2c6c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: megaphone_mat
+    second: {fileID: 2100000, guid: d642325e3f1c342439a10e6f969f1ddf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metal_mat
+    second: {fileID: 2100000, guid: a0d63335f6803cd4d9c0e0e5d533d05a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: parabola_mat
+    second: {fileID: 2100000, guid: bc7e92d791ab6bb4ea97a26f28a4d468, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pipe_mat
+    second: {fileID: 2100000, guid: ce9a0ea3542eb1d45b606d0a0a1aff36, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pole_mat
+    second: {fileID: 2100000, guid: de29c48b71394e34689a26bca366be68, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: redlight_m
+    second: {fileID: 2100000, guid: fc8ad57b131cbb748a56c41418b283a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: roof_mat
+    second: {fileID: 2100000, guid: 471451e43677a5a4cb06ae60a900cc08, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rust_mat
+    second: {fileID: 2100000, guid: 2548e373c98dcba4fa345f382e099904, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shed_roof_mat
+    second: {fileID: 2100000, guid: bcc92e92150d10b4f942243a22badec0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stairs_mat
+    second: {fileID: 2100000, guid: a4e86633a4bea284bbec48994efc4570, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: streetprops_mat
+    second: {fileID: 2100000, guid: c0b98b966e1828444ae7fd946f393dbb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: walls_mat
+    second: {fileID: 2100000, guid: 3d0e6a4d7433b644ea40a2b8d4e2d008, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: windows_mat
+    second: {fileID: 2100000, guid: b54f72e9aac64654b9327e1bb84e4205, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wood_mat
+    second: {fileID: 2100000, guid: 84145537135efd041816ab349096fdd3, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709609304084469624
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 291323373297739408}
+  - component: {fileID: 6722356504054273241}
+  m_Layer: 0
+  m_Name: WeatherManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &291323373297739408
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709609304084469624}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1508.396, y: 0, z: 15276.326}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6722356504054273241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709609304084469624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fe5e5a9dbce6834cae040179a0275ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeatherManager
+  weatherDatas:
+  - location: CDMX
+    latitude: 19.4285
+    longitude: -99.1277
+    timezone: 
+    temp: 0
+    description: 
+  - location: London
+    latitude: 51.50853
+    longitude: -0.12574
+    timezone: 
+    temp: 0
+    description: 
+  - location: Anchorage
+    latitude: 61.21806
+    longitude: -149.90028
+    timezone: 
+    temp: 0
+    description: 
+  - location: Longyearbyen
+    latitude: 78.22
+    longitude: 15.65
+    timezone: 
+    temp: 0
+    description: 
+  - location: Reikiavik
+    latitude: 64.14
+    longitude: -21.89
+    timezone: 
+    temp: 0
+    description: 
+  - location: Ushuaia
+    latitude: -54.8
+    longitude: -68.3
+    timezone: 
+    temp: 0
+    description: 
+  - location: "Bogot\xE1"
+    latitude: 4.71
+    longitude: -74.07
+    timezone: 
+    temp: 0
+    description: 
+  - location: Miami
+    latitude: 25.76
+    longitude: -80.19
+    timezone: 
+    temp: 0
+    description: 
+  - location: Dubai
+    latitude: 25.2
+    longitude: 55.27
+    timezone: 
+    temp: 0
+    description: 
+  - location: Phoenix
+    latitude: 33.44
+    longitude: -112.07
+    timezone: 
+    temp: 0
+    description: 
+  unitType: 2
+  mainLight: {fileID: 0}
+  globalVolume: {fileID: 0}
+  transition: 0.25
+  apiURL: 
